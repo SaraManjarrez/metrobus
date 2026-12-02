@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.express as px
 from dash import Dash, dcc, html, Input, Output
 
-metrobus = pd.read_csv("metrobus_limpio.csv")
+metrobus = pd.read_csv("Metrobus_limpio.csv")
 lineas = sorted(metrobus["linea"].unique())  # Corregido: metro -> metrobus
 
 app = Dash(__name__)
